@@ -1,21 +1,17 @@
 # ViewHolderArrayAdapter
+
 A replacement of `ArrayAdapter` which makes use of `ViewHolder`s from the RecyclerView API.
 
-[![Build Status](https://travis-ci.org/Commit451/ViewHolderArrayAdapter.svg?branch=master)](https://travis-ci.org/Commit451/ViewHolderArrayAdapter) [![](https://jitpack.io/v/Commit451/ViewHolderArrayAdapter.svg)](https://jitpack.io/#Commit451/ViewHolderArrayAdapter)
+[![Build](https://github.com/Commit451/ViewHolderArrayAdapter/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/ViewHolderArrayAdapter/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/viewholderarrayadapter.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/viewholderarrayadapter)
 
-# Dependency
-```gradle
-allprojects {
-    repositories {
-        maven { url "https://jitpack.io" }
-    }
-}
-```
-and within your module's `build.gradle`
+## Dependency
 
-```gradle
+Add `mavenCentral()` to your dependency repositories, then use the latest published version:
+
+```kotlin
 dependencies {
-    implementation 'com.github.Commit451:ViewHolderArrayAdapter:insert.latest.version'
+    implementation("com.commit451:viewholderarrayadapter:3.0.2")
 }
 ```
 
